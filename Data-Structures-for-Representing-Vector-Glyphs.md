@@ -14,8 +14,9 @@ In no particular order:
 
 ### Lessons Learned
 
-1. The "intersection problem" is only a problem for on-curve control points. We can tolerate some error in non-identical off-curve control points, since that merely results in a slightly different-looking glyph. Errors in the on-curve control point, however, can lead to unrenderable glyphs. _(This means we can treat on- and off-curve control points differently!)_
-2. One data structure that perfectly captures this intersection data is the adjacency matrix! However, that is too large (scales as N^2). We should consider looking into other representations of discrete graphs.
+1. The "intersection problem" is only a problem for on-curve control points. We can tolerate some error in non-identical off-curve control points, since that merely results in a slightly different-looking glyph. Errors in the on-curve control point, however, can lead to unrenderable glyphs.
+2. This means we can treat on- and off-curve control points differently! For example, consider a two-step generation process: first we generate the on-curve control points (with some special intersection properties), and then we generate the off-curve control points (which need not have any special intersection properties at all).
+3. One data structure that perfectly captures this intersection data is the adjacency matrix! However, that is too large (scales as N^2). We should consider looking into other representations of discrete graphs.
 
 ## Example Data Structures
 
