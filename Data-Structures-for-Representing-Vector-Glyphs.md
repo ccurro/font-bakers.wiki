@@ -20,5 +20,16 @@ In no particular order:
 
 ## Example Data Structures
 
-1. Adjacency matrix and coordinates (Nikola and Karol's)
+Let N be the number of control points.
+
+1. Adjacency matrix and coordinates (Nikola and Karol's).
+    - Shape = [N, N, 3]
+    - [:, :, 0] is the N x N adjacency matrix. Control points are "adjacent" if they belong to the same Bezier curve.
+    - [i, :, 1] and [i, :, 2] are the x- and y-coordinates of the i'th control point, respectively.
+    1. Too big, and scales quadratically with the number of control points. Notice the redundancy in this data structure: the coordinates are repeated along the second axis. Recall our discussion of "shunting" the main diagonal to the top, and how this was not possible due to counter spaces.
+    2. But contains the adjacency matrix, which offers one resolution to the intersection problem.
 2. Dense representation (with some lexicographical tagging?)
+    - Shape = [3, N]
+    - [0, i] and [1, i] are the x- and y-coordinates of the i'th control point, respectively.
+    - [2, i] is an integer indicating the intersection properties of the i'th control point... somehow???
+    1. Not fleshed out entirely: specifying the intersection properties is _critical_.
