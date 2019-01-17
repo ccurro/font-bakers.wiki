@@ -10,7 +10,7 @@ In no particular order:
 
 1. It is important to note that N is variable. Ideally, we would like the data structure (and the network architecture) to accommodate arbitrarily large N.
 2. The data structure must be small. E.g. the adjacency matrix scales as N^2, which is unacceptably large even for reasonable glyphs.
-3. The data structure must resolve the "intersection problem". In a few words, the problem is that Bezier curves that intersect must have terminal control points that are _exactly the same_. This is more than just a mere exercise in pedantry: if such intersection control points are merely approximately equal, this will result in an unrenderable graphic (think of some ink-filling algorithm). Ideally, we would like the data structure to inherently resolve this problem.
+3. The data structure must resolve the "intersection problem". In a few words, the problem is that Bezier curves that intersect must have terminal control points that are _exactly the same_. This is more than just an exercise in pedantry, or some condition that is ideally but not necessarily satisfied: if such intersection control points are merely approximately equal, this will result in an unrenderable graphic (think of some ink-filling algorithm). Ideally, we would like the data structure to inherently resolve this problem.
 
 ### Lessons Learned
 
