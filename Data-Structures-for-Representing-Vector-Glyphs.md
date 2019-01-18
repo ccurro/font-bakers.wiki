@@ -31,7 +31,7 @@ In no particular order:
     - [0, i] and [1, i] are the x- and y-coordinates of the i'th control point, respectively.
     - [2, i] is an integer indicating the intersection properties of the i'th control point... somehow???
     1. Not fleshed out entirely: specifying the intersection properties is _critical_.
-3. asdfasdf (Curro's)
+3. Representation in terms of closed shapes (Curro's)
     - Shape = [M, 4N-1, 3]. (M = number of closed shapes, N = number of Bezier curves. We assume the last on-curve control point is the same as the first one.)
     - The 3 dim contains the (x, y) coordinates of the control points while the last element is binary for an end of shape signal.
     - A "T" for example would have all the but the first row of the first dimension contain 1s in the end of of shape signal to say there is only one shape.
