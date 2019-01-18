@@ -20,16 +20,20 @@ In no particular order:
 
 ## Example Data Structures
 
-Let N be the number of control points.
-
 1. Adjacency matrix and coordinates (Nikola and Karol's).
-    - Shape = [N, N, 3]
+    - Shape = [N, N, 3] (N = number of control points)
     - [:, :, 0] is the N x N adjacency matrix. Control points are "adjacent" if they belong to the same Bezier curve.
     - [i, :, 1] and [i, :, 2] are the x- and y-coordinates of the i'th control point, respectively.
     1. Too big, and scales quadratically with the number of control points. Notice the redundancy in this data structure: the coordinates are repeated along the second axis. Recall our discussion of "shunting" the main diagonal to the top, and how this was not possible due to counter spaces.
     2. But contains the adjacency matrix, which offers one resolution to the intersection problem.
 2. Dense representation (with some lexicographical tagging?)
-    - Shape = [3, N]
+    - Shape = [3, N] (N = number of control points.)
     - [0, i] and [1, i] are the x- and y-coordinates of the i'th control point, respectively.
     - [2, i] is an integer indicating the intersection properties of the i'th control point... somehow???
     1. Not fleshed out entirely: specifying the intersection properties is _critical_.
+3. asdfasdf (Curro's)
+    - Shape = [M, 4N-1, 3]. (M = number of closed shapes, N = number of Bezier curves. We assume the last on-curve control point is the same as the first one.)
+    - The 3 dim contains the (x, y) coordinates of the control points while the last element is binary for an end of shape signal.
+    - A "T" for example would have all the but the first row of the first dimension contain 1s in the end of of shape signal to say there is only one shape.
+    1. We can increasingly regularize in groups of 4 to punish complex shapes.
+    2. We'd also regularize the number of shapes (M dim) since glyphs with 1 or 2 curves are most common.
