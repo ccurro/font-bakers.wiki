@@ -1,5 +1,7 @@
 ## 1/18
 
+Curro's initial implementation of a rasterizer: https://gist.github.com/ccurro/64640ebd3d9a7772aba7e854cac63a05
+
 ***
 
 ## 1/17
