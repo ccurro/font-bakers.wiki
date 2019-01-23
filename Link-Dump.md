@@ -1,7 +1,13 @@
 ## 1/22
 
+PyTorch data serialization:
+
 https://stanford.edu/~shervine/blog/pytorch-how-to-generate-data-parallel
 https://pytorch.org/tutorials/beginner/data_loading_tutorial.html
+
+PyTorch support for HalfTensors on CUDA:
+
+https://discuss.pytorch.org/t/pytorch1-0-halftensor-support/
 
 ## 1/18
 
