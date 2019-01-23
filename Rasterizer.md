@@ -1,12 +1,3 @@
-## To-Do List:
-
-- [ ] Implement "base"
-- [ ] Implement "shrunk"
-- [ ] Investigate using half-precision floating point numbers
-- [ ] Investigate any Tensorflow-specific performance optimizations
-- [ ] Investigate the varying widths of rasters
-- [ ] Rasterize some actual fonts
-
 ## "Density" Problem
 
 ![Equation for a Bezier curve](https://scontent-iad3-1.xx.fbcdn.net/v/t1.15752-9/50399574_343987236423237_4726179560092073984_n.png?_nc_cat=103&_nc_ht=scontent-iad3-1.xx&oh=0a88319125a9f728e48888183a45cf34&oe=5CCEC9C1)
