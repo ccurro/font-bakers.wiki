@@ -8,7 +8,7 @@ The problem is that, just because we feed in a `linspace`, doesn't mean we get a
 
 Rasterized using `base`    | Rasterized using `shrunk`
 :-------------------------:|:-------------------------:
-![](https://scontent.xx.fbcdn.net/v/t1.15752-0/p480x480/50442638_754224804955950_7576201870671085568_n.png?_nc_cat=109&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=5b707e2b41e87361b4cfcb67a6952ed8&oe=5CBCF307) | ![](https://scontent-iad3-1.xx.fbcdn.net/v/t1.15752-0/p480x480/50332464_561682501014401_3604232895767511040_n.png?_nc_cat=104&_nc_ht=scontent-iad3-1.xx&oh=f0365789d35be4df1a9631a4c4180a28&oe=5CD0F6E7)
+![](https://scontent.xx.fbcdn.net/v/t1.15752-0/p480x480/50442638_754224804955950_7576201870671085568_n.png?_nc_cat=109&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=5b707e2b41e87361b4cfcb67a6952ed8&oe=5CBCF307) | ![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/50456901_368675863689990_7580793852135473152_n.png?_nc_cat=100&_nc_ht=scontent-lga3-1.xx&oh=defd5bcc3c10fa0f0176c5e9fe0552d9&oe=5CB75937)
 
 This image is the same vector glyph (i.e. the same control points) but rastered using the "base" and "shrunk" methods. Now, for the "base" raster you can actually count how many "dense" bits there are: it looks like 3 or 4. So the discriminator can infer that there are 3 or 4 Bezier curves.
 
