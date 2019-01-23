@@ -1,3 +1,19 @@
+## 1/23
+Understanding ttf the best explanation we've seen so far
+http://chanae.walon.org/pub/ttf/ttf_glyphs.htm
+
+Parquet vs Avro
+http://kitesdk.org/docs/1.1.0/Parquet-vs-Avro-Format.html
+
+fastavro docs
+https://fastavro.readthedocs.io/en/latest/
+
+avro docs:
+http://avro.apache.org/docs/current/
+
+working with the parquet format using pyarrow:
+https://arrow.apache.org/docs/python/parquet.html
+
 ## 1/22
 
 PyTorch data serialization:
@@ -26,22 +42,6 @@ If anybody wants to start looking at the ttx file this may prove useful:
 - http://boscoh.com/programming/reading-xml-serially.html
 - https://pypi.org/project/xmlr/
 - https://stackoverflow.com/questions/20733790/truetype-fonts-glyph-are-made-of-quadratic-bezier-why-do-more-than-one-consecu
-
-## 1/23
-Understanding ttf the best explanation we've seen so far
-http://chanae.walon.org/pub/ttf/ttf_glyphs.htm
-
-Parquet vs Avro
-http://kitesdk.org/docs/1.1.0/Parquet-vs-Avro-Format.html
-
-fastavro docs
-https://fastavro.readthedocs.io/en/latest/
-
-avro docs:
-http://avro.apache.org/docs/current/
-
-working with the parquet format using pyarrow:
-https://arrow.apache.org/docs/python/parquet.html
 
 
 
