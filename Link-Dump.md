@@ -1,3 +1,10 @@
+## 1/27
+
+Some relevant papers that have been brought up before:
+
+- NVIDIA StyleGAN: https://stylegan.xyz/paper, https://stylegan.xyz/video
+- Uber CoordConv: https://eng.uber.com/coordconv/
+
 ## 1/23
 Understanding ttf the best explanation we've seen so far
 http://chanae.walon.org/pub/ttf/ttf_glyphs.htm
