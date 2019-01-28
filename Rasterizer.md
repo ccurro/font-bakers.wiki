@@ -20,10 +20,24 @@ Rasterized using `base`    | Rasterized using `shrunk`
 
 This image is the same vector glyph (i.e. the same control points) but rastered using the "base" and "shrunk" methods. Now, for the "base" raster you can actually count how many "dense" bits there are: it looks like 3 or 4. So the discriminator can infer that there are 3 or 4 Bezier curves.
 
-Now, suppose that for a capital A, the average number of Bezier curves is 32. i.e. most designers use 32 Beziers to define a capital A. Separately, suppose that we, the fontbakers, allow all our glyphs to be generated with 256 Beziers (which is certainly something we may do).
+Now, suppose that for a capital A, the average number of Bezier curves is 32, i.e. most designers use 32 Beziers to define a capital A. Separately, suppose that we, the fontbakers, allow all our glyphs to be generated with 256 Beziers (which is certainly something we may do). I.e. we may over-specify the glyph using more Bezier curves than is necessary, in the hopes that the generator will learn to meaningfully use all of the curves it is provided.
 
-The discriminator will just need to _count_ the number of dense blobs, and it can tell whether its real, or if we generated it. So the generator won't learn to generate things that look like capital A's, it'll just writhe around in stupidity because no shape can conceal the number of dense regions.
+The discriminator will just need to _count_ the number of dense blobs, and it can tell whether it is a real glyph, or if we generated it. So the generator won't learn to generate things that look like capital A's, because no shape can conceal the number of dense regions.
 
 ## Solution to Density Problem: Equalization/Speed Scaling
+
+In pseudocode:
+
+``` python
+t = torch.linspace(0, 1)
+samples = B(t)  # Shape: [num_samples, 2]
+raster = drop_gaussians(samples)  # Shape: [resolution, resolution, num_samples]
+speeds = torch.norm(B_deriv(t))  # Euclidean norm. Shape: [num_samples, ]
+raster = torch.matmul(raster, speeds)  # Shape: [resolution, resolution]
+```
+
+where `B(t)` is the Bezier polynomial (see above), and `B_deriv(t)` is its first derivative.
+
+In short, we scale each Gaussian by the speed of the Bezier curve at that point. Since the curve gets faster  further away from the vertex, this achieves the equalizing effect we want. 
 
 ![](https://scontent-iad3-1.xx.fbcdn.net/v/t1.15752-9/50949596_2282608351763342_6345156070591168512_n.png?_nc_cat=104&_nc_ht=scontent-iad3-1.xx&oh=10d8660463a5fb7ef7be9380c8e14bab&oe=5CFA1261)
