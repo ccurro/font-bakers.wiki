@@ -1,6 +1,6 @@
 ## 1/27
 
-Some relevant papers that have been brought up before:
+Some relevant papers that have been brought up before (migrating from [#28](https://github.com/ccurro/font-bakers/pull/28)):
 
 - NVIDIA StyleGAN: https://stylegan.xyz/paper, https://stylegan.xyz/video
 - Uber CoordConv: https://eng.uber.com/coordconv/
