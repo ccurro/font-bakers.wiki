@@ -1,3 +1,7 @@
+## 1/31
+
+How to make a good plot, by Curro: https://gist.github.com/ccurro/9b2f01e91f144241de071ab8fe315105
+
 ## 1/27
 
 Some relevant papers that have been brought up before (migrating from [#28](https://github.com/ccurro/font-bakers/pull/28)):
