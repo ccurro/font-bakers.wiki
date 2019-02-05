@@ -10,7 +10,7 @@ As we are moving to pytorch for the ease of rasterization, we can no longer use 
 The pytorch method of handling larger datasets seems to be by building a dataset class and which inherets from the **data.Dataset** class then uses pytorch's **data.Dataloader()**. The **data.dataloader** takes a few parameters specifically, **batch_size**, **shuffle** and most importantly **num_workers** it then can call the __get_item__ method from our Dataset class in parallel with up to **num_workers** threads. The process is actually relatively straightforward, the code for the Dataset class is below followed by the code for the dataloader code.
 
 
-```
+```python
 import torch
 from torch.utils import data
 class Dataset(data.Dataset):
@@ -37,7 +37,7 @@ class Dataset(data.Dataset):
 ```
 
 
-```
+```python
 import torch
 from torch.utils import data
 
@@ -89,10 +89,10 @@ for epoch in range(max_epochs):
 
 Code from [here](https://stanford.edu/~shervine/blog/pytorch-how-to-generate-data-parallel#disqus-thread)
 
-Other sources
+Other resources
 
-https://pytorch.org/tutorials/beginner/data_loading_tutorial.html
-https://discuss.pytorch.org/t/loading-huge-data-functionality/346/30
+- https://pytorch.org/tutorials/beginner/data_loading_tutorial.html
+- https://discuss.pytorch.org/t/loading-huge-data-functionality/346/30
 
 
 
