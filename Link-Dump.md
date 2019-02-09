@@ -48,6 +48,10 @@ Helpful visualization of what our data structure needs to represent:
 
 ![](https://i.stack.imgur.com/6mz4E.png)
 
+![](https://cdn-images-1.medium.com/max/1600/1*ezQrZjSseSg1j7fZYEfIUA.png)
+
+![](https://i.stack.imgur.com/ymWlL.png)
+
 If anybody wants to start looking at the ttx file this may prove useful:
 
 - http://boscoh.com/programming/reading-xml-serially.html
