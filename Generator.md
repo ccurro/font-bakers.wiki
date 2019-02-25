@@ -4,3 +4,4 @@
 - [ ] Include Gaussian noise to capture "stochastic variation" among fonts of the same style... Do fonts even have stochastic variation within the same style?
 - [ ] Style mixing regularization... How does it work? Do we even want to regularize mixed styles?
 - [ ] StyleGAN does not use batch normalization, spectral normalization, attention, dropout, or pixelwise feature vector normalization at all. Are these really necessary for our GAN?
+- [ ] StyleGAN replaces upsampling with "bilinear filtering"... What does that mean, and are we doing that?
