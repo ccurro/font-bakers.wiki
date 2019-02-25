@@ -1,0 +1,5 @@
+- [ ] WGAN-GP for generator loss.
+- [ ] Midpoint regularization: generator must associate each off-curve point with a corresponding pair of on-curve points (to avoid "swapping" off-curve points).
+- [ ] Truncation trick: variety vs fidelity tradeoff.
+- [ ] Include Gaussian noise to capture "stochastic variation" among fonts of the same style... Do fonts even have stochastic variation within the same style?
+- [ ] Style mixing regularization... How does it work? Do we even want to regularize mixed styles?
